@@ -21,4 +21,4 @@ Sitio web de la Línea 160, desarrollado como proyecto del curso de Desarrollo W
 Abrir el archivo index.html en un navegador web.
 
 ## Sitio publicado
-Pendiente de publicación en GitHub Pages.
+https://gonzalogautan14-dotcom.github.io/clasegit/
