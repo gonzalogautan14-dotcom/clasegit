@@ -55,7 +55,6 @@ h3 {
 
 .navbar-nav {
     display: flex;
-    flex-wrap: nowrap;
     gap: 0.5rem;
 }
 
@@ -87,7 +86,7 @@ h3 {
 }
 
 
-nav li a:hover {
+.navbar-nav .nav-link:hover {
     text-decoration: underline;
     font-weight: bold;
 }
