@@ -380,7 +380,7 @@ footer {
 
 .boton {
   height: 5rem;
-  border: 2px blanchedalmond;
+  border: 2px solid blanchedalmond;
   padding: 2rem;
   border-radius: 2rem;
 }
