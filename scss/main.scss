@@ -1,0 +1,15 @@
+@use "utilities/variables";
+@use "utilities/mixins";
+
+@use "base/reseteo";
+@use "base/base";
+@use "base/tipografia";
+
+@use "layout/header";
+@use "layout/nav";
+@use "layout/footer";
+@use "layout/galeria";
+
+@use "components/tarjetas";
+@use "components/buttons";
+@import url('https://fonts.googleapis.com/css2?family=Inder&display=swap');

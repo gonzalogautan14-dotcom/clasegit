@@ -1,0 +1,24 @@
+{
+  "name": "coderhause",
+  "version": "1.0.0",
+  "description": "Sitio web de la Línea 160, desarrollado como proyecto del curso de Desarrollo Web de Coderhouse.",
+  "homepage": "https://github.com/gonzalogautan14-dotcom/clasegit#readme",
+  "bugs": {
+    "url": "https://github.com/gonzalogautan14-dotcom/clasegit/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gonzalogautan14-dotcom/clasegit.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "sass scss/main.scss css/style.css"
+  },
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}

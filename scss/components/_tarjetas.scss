@@ -1,0 +1,109 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* Contenedor principal de tarjetas */
+.elfrente {
+    background-color: $color-fondo;
+    display: grid;
+    grid-template-areas:
+        "unidad"
+        "servicios"
+        "nuevas";
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 20px;
+
+    img {
+        width: 100%;
+        max-width: 20rem;
+        height: auto;
+        border-radius: $radio-tarjetas;
+    }
+}
+
+/* Ubicación de las tarjetas */
+.tarjeta-1 {
+    grid-area: unidad;
+}
+
+.tarjeta-2 {
+    grid-area: servicios;
+}
+
+.tarjeta-3 {
+    grid-area: nuevas;
+}
+
+/* Tarjetas */
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1 300px;
+    max-width: 350px;
+    padding: 20px;
+}
+
+/* Contenedores */
+.contenedor-columna {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 20px;
+
+    img {
+        width: 100%;
+        max-width: 20rem;
+        height: auto;
+        object-fit: contain;
+        border-radius: 35px;
+    }
+}
+
+.contenedor-nosotros {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 20px;
+    width: 100%;
+    align-items: flex-start;
+
+    section {
+        flex: 1 1 300px;
+    }
+}
+
+.contenedor-info {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 20px;
+    width: 100%;
+    gap: 5rem;
+    justify-content: space-evenly;
+}
+
+
+&:hover {
+    background-color: $color-rojo;
+}
+
+
+/* Componentes de Bootstrap */
+.accordion,
+.accordion-item {
+    background-color: $color-rojo;
+}
+
+/* Diseño para pantallas grandes */
+@media (min-width: 1024px) {
+    .elfrente {
+        grid-template-areas: "unidad servicios nuevas";
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contenedor-nosotros {
+        flex-direction: row;
+    }
+}

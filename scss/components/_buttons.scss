@@ -1,0 +1,29 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+/* Botones */
+.centrado {
+    @include flex-center;
+    width: 100%;
+    min-height: 15vh;
+    background-color: $color-fondo;
+    padding: 20px;
+    text-align: center;
+}
+
+.mi-boton {
+    background-color: $color-rojo;
+    border-radius: 10px;
+    height: 7vh;
+}
+
+.boton {
+    height: 5rem;
+    border: 2px blanchedalmond;
+    padding: 2rem;
+    border-radius: $radio-tarjetas;
+
+    &:hover {
+        background-color: $color-rojo;
+    }
+}

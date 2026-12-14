@@ -1,0 +1,107 @@
+@use "../utilities/variables" as *;
+
+/* Menú de navegación */
+.navbar-nav {
+    display: flex;
+    gap: 0.5rem;
+
+    .nav-link {
+        color: $color-blanco;
+        text-decoration: none;
+        font-family: $fuente-titulos;
+        font-size: 1.2rem;
+        white-space: nowrap;
+
+        &:hover {
+            text-decoration: underline;
+            font-weight: bold;
+        }
+    }
+}
+
+.menu-lista {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Efectos de navegación */
+nav a {
+    transition: all 0.3s ease;
+
+    &:focus {
+        outline: 2px solid white;
+        outline-offset: 4px;
+    }
+
+    &:active {
+        color: black;
+        transform: scale(0.95);
+    }
+}
+
+
+/* Orden del menú en celulares */
+@media (max-width: 991.98px) {
+    .navbar>.container-fluid {
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: start;
+        align-items: center;
+        column-gap: 1.5rem;
+    }
+
+    .navbar>.container-fluid>.navbar-toggler {
+        grid-column: 1;
+        grid-row: 1;
+        display: block;
+        visibility: visible;
+        margin: 0;
+    }
+
+    .navbar>.container-fluid>.navbar-brand {
+        grid-column: 2;
+        grid-row: 1;
+        margin: 0;
+    }
+
+    .navbar>.container-fluid>.navbar-collapse {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: 100%;
+    }
+
+    .logo {
+        width: 200px;
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* Navegación en escritorio */
+@media (min-width: 992px) {
+    .navbar>.container-fluid {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .navbar-brand {
+        margin-right: 1rem;
+    }
+
+    .navbar-collapse {
+        flex-grow: 1;
+    }
+
+    .navbar-nav {
+        margin-left: auto;
+        gap: 1.5rem;
+    }
+
+    .logo {
+        width: 230px;
+        max-width: 100%;
+        height: auto;
+    }
+}

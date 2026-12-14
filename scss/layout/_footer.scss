@@ -1,0 +1,35 @@
+@use "../utilities/variables" as *;
+
+/* Pie de página */
+footer {
+    margin-top: 3rem;
+    background-color: $color-footer;
+    color: $color-antiquewhite;
+    font-size: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+}
+
+/* Redes sociales */
+.redes {
+    width: 5rem;
+    height: 5rem;
+}
+
+.redes-lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    list-style: none;
+}
+
+/* Footer en pantallas grandes */
+@media (min-width: 1024px) {
+    footer {
+        flex-direction: row;
+    }
+}

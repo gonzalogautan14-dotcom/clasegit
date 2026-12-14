@@ -1,0 +1,38 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+/* Estilos generales */
+
+body {
+    font-family: $fuente-principal;
+    background-color: $color-fondo;
+    color: $color-texto;
+}
+
+/* Imágenes adaptables */
+img {
+    @include imagen-responsive;
+}
+
+/* Carrusel */
+#carouselLinea160 {
+    max-width: 800px;
+    margin: 20px auto;
+
+    img {
+        width: 100%;
+        height: 450px;
+        object-fit: contain;
+    }
+}
+
+/* Contenido principal */
+main {
+    color: red;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 2rem auto 0;
+    padding: 20px;
+    box-sizing: border-box;
+}

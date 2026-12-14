@@ -1,0 +1,31 @@
+@use "../utilities/variables" as *;
+
+/* Encabezado */
+
+.encabezado {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: space-between;
+    background-color: $color-rojo;
+    padding: 20px;
+}
+
+.encabezado .navbar {
+    width: 100%;
+}
+
+
+/* Logo */
+.logo {
+    width: 230px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Encabezado en pantallas grandes */
+@media (min-width: 1024px) {
+    .encabezado {
+        flex-direction: row;
+    }
+}
