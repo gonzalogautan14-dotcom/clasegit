@@ -300,10 +300,6 @@ footer {
   border-radius: 2rem;
 }
 
-.tarjeta {
-  max-width: 330px;
-}
-
 /* Ubicación de las tarjetas */
 .tarjeta-1 {
   grid-area: unidad;
@@ -318,11 +314,6 @@ footer {
 }
 
 /* Tarjetas */
-&:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
-}
-
 .tarjeta {
   display: flex;
   flex-direction: column;
@@ -330,8 +321,12 @@ footer {
   align-items: center;
   gap: 1rem;
   flex: 1 1 300px;
-  max-width: 350px;
+  max-width: 330px;
   padding: 20px;
+}
+.tarjeta:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
 /* Contenedores */
@@ -373,10 +368,6 @@ footer {
   justify-content: space-evenly;
 }
 
-&:hover {
-  background-color: #ff0000;
-}
-
 /* Componentes de Bootstrap */
 .accordion,
 .accordion-item {
@@ -391,6 +382,22 @@ footer {
   }
   .contenedor-nosotros {
     flex-direction: row;
+  }
+}
+/* Diseño para tablets */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .elfrente {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas: "unidad servicios" "nuevas nuevas";
+  }
+  .contenedor-nosotros {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .contenedor-columna {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 }
 /* Botones */
