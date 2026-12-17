@@ -300,6 +300,10 @@ footer {
   border-radius: 2rem;
 }
 
+.tarjeta {
+  max-width: 330px;
+}
+
 /* Ubicación de las tarjetas */
 .tarjeta-1 {
   grid-area: unidad;

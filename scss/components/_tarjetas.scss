@@ -27,6 +27,12 @@
     }
 }
 
+$ancho-tarjeta: 350px;
+
+.tarjeta {
+    max-width: $ancho-tarjeta - 20px;
+}
+
 /* Ubicación de las tarjetas */
 .tarjeta-1 {
     grid-area: unidad;
