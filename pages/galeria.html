@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="../css/style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <title>Galería | Línea 160</title>
 </head>
 
@@ -61,7 +62,7 @@
     </header>
     <main>
 
-        <h1>Galería de unidades</h1>
+        <h1 data-aos="fade-up">Galería de unidades</h1>
         <div id="carouselLinea160" class="carousel slide" data-bs-ride="carousel">
 
             <div class="carousel-inner">
@@ -151,6 +152,13 @@
     </footer>
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
 </body>
 
 </html>

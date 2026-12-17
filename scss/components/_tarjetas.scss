@@ -1,6 +1,12 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
+.estilo-base {
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
 /* Contenedor principal de tarjetas */
 .elfrente {
     background-color: $color-fondo;
@@ -35,31 +41,36 @@
 }
 
 /* Tarjetas */
+&:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
 .tarjeta {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    @extend .estilo-base;
+    @include flex-center(column, 1rem);
+
     flex: 1 1 300px;
     max-width: 350px;
     padding: 20px;
 }
 
+
 /* Contenedores */
+
 .contenedor-columna {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1rem;
+    @include flex-center(column, 1rem);
+
     padding: 20px;
 
     img {
-        width: 100%;
-        max-width: 20rem;
-        height: auto;
+        @include imagen-responsive(20rem);
+
         object-fit: contain;
         border-radius: 35px;
     }
 }
+
 
 .contenedor-nosotros {
     display: flex;

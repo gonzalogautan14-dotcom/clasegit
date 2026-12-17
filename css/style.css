@@ -17,6 +17,7 @@ body {
 /* Imágenes adaptables */
 img {
   width: 100%;
+  max-width: 100%;
   height: auto;
 }
 
@@ -41,6 +42,20 @@ main {
   margin: 2rem auto 0;
   padding: 20px;
   box-sizing: border-box;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animacion-entrada {
+  animation: aparecer 0.8s ease-out;
 }
 
 /* Tipografía de títulos */
@@ -263,6 +278,12 @@ footer {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+.estilo-base, .tarjeta {
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
 /* Contenedor principal de tarjetas */
 .elfrente {
   background-color: #000000;
@@ -293,10 +314,17 @@ footer {
 }
 
 /* Tarjetas */
+&:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
 .tarjeta {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
+  gap: 1rem;
   flex: 1 1 300px;
   max-width: 350px;
   padding: 20px;
@@ -306,6 +334,7 @@ footer {
 .contenedor-columna {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
   gap: 1rem;
   padding: 20px;
@@ -363,8 +392,10 @@ footer {
 /* Botones */
 .centrado {
   display: flex;
+  flex-direction: row;
   justify-content: center;
   align-items: center;
+  gap: 0;
   width: 100%;
   min-height: 15vh;
   background-color: #000000;
